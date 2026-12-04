@@ -7813,3 +7813,4 @@
 {"ts": "2026-12-04T17:32:20+00:00", "bikes": 37, "bikes_mechanical": 33, "bikes_electric": 4, "stands": 1, "capacity": 40, "status": "OPEN"}
 {"ts": "2026-12-04T17:46:53+00:00", "bikes": 38, "bikes_mechanical": 34, "bikes_electric": 4, "stands": 0, "capacity": 40, "status": "OPEN"}
 {"ts": "2026-12-04T18:02:19+00:00", "bikes": 38, "bikes_mechanical": 34, "bikes_electric": 4, "stands": 1, "capacity": 40, "status": "OPEN"}
+{"ts": "2026-12-04T18:16:57+00:00", "bikes": 39, "bikes_mechanical": 33, "bikes_electric": 6, "stands": 0, "capacity": 40, "status": "OPEN"}
